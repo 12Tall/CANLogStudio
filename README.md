@@ -14,7 +14,7 @@
 
 ## 下载
 
-在 GitHub 的 **Actions → Build and test** 运行结果中下载构建产物，或在推送 `v*` 标签后到 **Releases**（草稿）下载：
+到 GitHub **Releases** 下载（main 分支每次构建成功后自动发布），或在 **Actions → Build and test** 运行结果中下载构建产物：
 
 | 文件 | 说明 |
 |---|---|
@@ -71,7 +71,7 @@ python scripts/smoke_test.py build/onefile/CANLogStudio --gui   # 用打包后�
 `.github/workflows/build.yml`：
 1. **test**：Ubuntu 22.04 与 Windows 上运行全部 pytest（含 offscreen GUI 测试）。
 2. **build**：分别在 Windows / Linux 上用 Nuitka 构建 standalone 与 onefile，并对两者运行 `scripts/smoke_test.py`（转换、ASCII 提取、坏文件、中日文路径、GUI 启动）。
-3. **release**：推送 `v*` 标签时创建草稿 Release 并附带全部产物与 SHA256。
+3. **release**：main 分支构建成功后自动发布 `v<版本号>` Release（版本号取自 `core/__init__.py` 的 `__version__`），附带全部产物与 SHA256；同版本再次构建会更新附件，发布新版本时先修改 `__version__`。
 
 ## 目录结构
 ```
