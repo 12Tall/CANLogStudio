@@ -1,0 +1,7 @@
+# Runtime dependencies (pinned; see THIRD_PARTY_NOTICES.md for licenses)
+PySide6-Essentials==6.12.1
+shiboken6==6.12.1
+python-can==4.6.1
+packaging==26.4
+typing_extensions==4.16.0
+wrapt==1.17.3

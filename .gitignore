@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+LICENSES/
+.nuitka-cache/
+nuitka-crash-report.xml
+*.part
+test-results.xml
+tests/data/*
+!tests/data/README.md
